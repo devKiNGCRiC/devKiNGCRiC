@@ -24,7 +24,7 @@
 - 🍳 Right now: shipping my capstone **Wanderlens**, leveling up **PinchPop**, learning **RAG**
 - 🧠 DSA daily. Placements loading...
 - 💬 Ask me about React, Node / Express, MongoDB, Supabase or Java
-- 🎨 Side interests: design, Travel and Indian stories
+- 🎨 Side interests: design, Travel, Chess and Indian stories
 
 ## ✦ Main quests
 
